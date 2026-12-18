@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="236" viewBox="0 0 880 236" role="img" aria-label="Aether End-to-End Static Inspection Pipeline">
+  <defs>
+    <linearGradient id="bgStage" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="100%" stop-color="#0A1020"/>
+    </linearGradient>
+    <radialGradient id="softAura" cx="50%" cy="0%" r="75%">
+      <stop offset="0%" stop-color="#0E7490" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#050811" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nodeGlass" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#111A30"/>
+      <stop offset="100%" stop-color="#090E1C"/>
+    </linearGradient>
+    <linearGradient id="stageBorder" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0.5"/>
+    </linearGradient>
+    <filter id="dotGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feDropShadow dx="0" dy="0" stdDeviation="3.5" flood-color="#22D3EE" flood-opacity="0.85"/>
+    </filter>
+    <style>
+      .packet-a {
+        animation: travelA 4.8s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+      }
+      .packet-b {
+        animation: travelB 4.8s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+        animation-delay: 2.4s;
+      }
+      @keyframes travelA {
+        0% { transform: translateX(0px); opacity: 0; }
+        12% { opacity: 1; }
+        88% { opacity: 1; }
+        100% { transform: translateX(22px); opacity: 0; }
+      }
+      @keyframes travelB {
+        0% { transform: translateX(0px); opacity: 0; }
+        12% { opacity: 1; }
+        88% { opacity: 1; }
+        100% { transform: translateX(22px); opacity: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .packet-a, .packet-b { animation: none; opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <!-- Stage container -->
+  <rect width="880" height="236" rx="18" fill="url(#bgStage)"/>
+  <rect width="880" height="236" rx="18" fill="url(#softAura)"/>
+  <rect x="0.75" y="0.75" width="878.5" height="234.5" rx="18" fill="none" stroke="url(#stageBorder)" stroke-width="1.2"/>
+
+  <!-- Top Bar Header -->
+  <text x="28" y="29" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" font-weight="700" fill="#7888A3" letter-spacing="1.6">INSPECTION PIPELINE · SINGLE-PASS STREAMING ARCHITECTURE</text>
+  <rect x="742" y="16" width="110" height="20" rx="10" fill="#064E3B" fill-opacity="0.55" stroke="#34D399" stroke-opacity="0.35" stroke-width="0.8"/>
+  <circle cx="755" cy="26" r="2.8" fill="#34D399"/>
+  <text x="764" y="29.5" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="9" font-weight="700" fill="#6EE7B7">ZERO MUTATION</text>
+  <line x1="28" y1="44" x2="852" y2="44" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Stage 1: Acquire -->
+  <g transform="translate(28, 60)">
+    <rect width="188" height="148" rx="12" fill="url(#nodeGlass)" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1"/>
+    <line x1="14" y1="0.8" x2="174" y2="0.8" stroke="#E0FEFF" stroke-opacity="0.22" stroke-width="1"/>
+    <text x="16" y="24" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#38BDF8" letter-spacing="1.2">01 · ACQUIRE</text>
+    <text x="16" y="48" font-family="-apple-system, 'SF Pro Display', 'Inter', sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">safeopen Primitives</text>
+    <text x="16" y="72" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" fill="#CBD5E1">• O_RDONLY · O_NOATIME</text>
+    <text x="16" y="92" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" fill="#CBD5E1">• O_NOFOLLOW · Nonblock</text>
+    <text x="16" y="112" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" fill="#94A3B8">• Live host or --root</text>
+    <text x="16" y="132" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" fill="#94A3B8">• Single-pass SHA256</text>
+  </g>
+
+  <!-- Connector 1 -> 2 -->
+  <line x1="216" y1="134" x2="240" y2="134" stroke="#1E293B" stroke-width="1.5"/>
+  <circle cx="217" cy="134" r="3" fill="#22D3EE" filter="url(#dotGlow)" class="packet-a"/>
+
+  <!-- Stage 2: Triage -->
+  <g transform="translate(240, 60)">
+    <rect width="188" height="148" rx="12" fill="url(#nodeGlass)" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1"/>
+    <line x1="14" y1="0.8" x2="174" y2="0.8" stroke="#E0FEFF" stroke-opacity="0.22" stroke-width="1"/>
+    <text x="16" y="24" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#22D3EE" letter-spacing="1.2">02 · TRIAGE</text>
+    <text x="16" y="48" font-family="-apple-system, 'SF Pro Display', 'Inter', sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">7 Forensic Modules</text>
+    <text x="16" y="72" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" fill="#CBD5E1">• Process + hidden PID</text>
+    <text x="16" y="92" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" fill="#CBD5E1">• Persistence &amp; IPC</text>
+    <text x="16" y="112" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" fill="#94A3B8">• kallsyms DKOM / eBPF</text>
+    <text x="16" y="132" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" fill="#94A3B8">• Net inodes &amp; Container</text>
+  </g>
+
+  <!-- Connector 2 -> 3 -->
+  <line x1="428" y1="134" x2="452" y2="134" stroke="#1E293B" stroke-width="1.5"/>
+  <circle cx="429" cy="134" r="3" fill="#22D3EE" filter="url(#dotGlow)" class="packet-b"/>
+
+  <!-- Stage 3: Inspect -->
+  <g transform="translate(452, 60)">
+    <rect width="188" height="148" rx="12" fill="url(#nodeGlass)" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1"/>
+    <line x1="14" y1="0.8" x2="174" y2="0.8" stroke="#E0FEFF" stroke-opacity="0.22" stroke-width="1"/>
+    <text x="16" y="24" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#34D399" letter-spacing="1.2">03 · INSPECT</text>
+    <text x="16" y="48" font-family="-apple-system, 'SF Pro Display', 'Inter', sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">Dual Engine + Ground</text>
+    <text x="16" y="72" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" fill="#CBD5E1">• 17 Regex + 5-Layer BFS</text>
+    <text x="16" y="92" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" fill="#CBD5E1">• YARA-X &amp; Go parity</text>
+    <text x="16" y="112" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" fill="#94A3B8">• Static ELF + W⊕X</text>
+    <text x="16" y="132" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" fill="#94A3B8">• 4-Distro pkgdb check</text>
+  </g>
+
+  <!-- Connector 3 -> 4 -->
+  <line x1="640" y1="134" x2="664" y2="134" stroke="#1E293B" stroke-width="1.5"/>
+  <circle cx="641" cy="134" r="3" fill="#34D399" filter="url(#dotGlow)" class="packet-a"/>
+
+  <!-- Stage 4: Surface -->
+  <g transform="translate(664, 60)">
+    <rect width="188" height="148" rx="12" fill="url(#nodeGlass)" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1"/>
+    <line x1="14" y1="0.8" x2="174" y2="0.8" stroke="#E0FEFF" stroke-opacity="0.22" stroke-width="1"/>
+    <text x="16" y="24" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#E0FEFF" letter-spacing="1.2">04 · SURFACE</text>
+    <text x="16" y="48" font-family="-apple-system, 'SF Pro Display', 'Inter', sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">Operator Dossiers</text>
+    <text x="16" y="72" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" fill="#CBD5E1">• 60 FPS Flight Deck</text>
+    <text x="16" y="92" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" fill="#CBD5E1">• CSP-Nonced HTML</text>
+    <text x="16" y="112" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" fill="#94A3B8">• Streaming NDJSON</text>
+    <text x="16" y="132" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" fill="#94A3B8">• MITRE ATT&amp;CK mapped</text>
+  </g>
+</svg>

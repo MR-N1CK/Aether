@@ -1,0 +1,234 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="270" viewBox="0 0 880 270" role="img" aria-label="Aether — Read-Only Linux Threat Hunting and Compromise Assessment">
+  <defs>
+    <!-- Deep obsidian stage -->
+    <linearGradient id="stageBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="55%" stop-color="#080E1B"/>
+      <stop offset="100%" stop-color="#0B1324"/>
+    </linearGradient>
+
+    <!-- Silky atmospheric aurora washes -->
+    <radialGradient id="auroraWashTop" cx="18%" cy="-10%" r="68%">
+      <stop offset="0%" stop-color="#0E7490" stop-opacity="0.34"/>
+      <stop offset="48%" stop-color="#0E7490" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#050811" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="auroraWashBottom" cx="88%" cy="112%" r="62%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#050811" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Titanium ice-to-cyan wordmark ramp -->
+    <linearGradient id="wordmarkRamp" x1="0%" y1="0%" x2="100%" y2="85%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="48%" stop-color="#E0FEFF"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+
+    <!-- Hairline specular border gradient (Apple Pro glass rim) -->
+    <linearGradient id="rimStroke" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E0FEFF" stop-opacity="0.22"/>
+      <stop offset="35%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0.45"/>
+    </linearGradient>
+
+    <!-- Frosted card surface -->
+    <linearGradient id="cardGlass" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#121C32" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#090F1E" stop-opacity="0.92"/>
+    </linearGradient>
+
+    <!-- Logo mark gradient -->
+    <linearGradient id="markStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E0FEFF"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+
+    <!-- Traveling specular light sweep -->
+    <linearGradient id="sheenGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#22D3EE" stop-opacity="0.65"/>
+      <stop offset="55%" stop-color="#E0FEFF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Soft refraction pass across glass -->
+    <linearGradient id="glassSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E0FEFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#E0FEFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <clipPath id="stageClip">
+      <rect width="880" height="270" rx="18"/>
+    </clipPath>
+
+    <filter id="bloomCyan" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="0" stdDeviation="8" flood-color="#22D3EE" flood-opacity="0.32"/>
+    </filter>
+    <filter id="cardElevation" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+
+    <style>
+      .rim-sheen {
+        animation: rimGlide 7.5s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+      }
+      @keyframes rimGlide {
+        0% { transform: translateX(-260px); opacity: 0; }
+        18% { opacity: 1; }
+        82% { opacity: 1; }
+        100% { transform: translateX(920px); opacity: 0; }
+      }
+      .glass-sweep {
+        animation: ambientSweep 11s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+      }
+      @keyframes ambientSweep {
+        0% { transform: translateX(-300px); opacity: 0; }
+        25% { opacity: 1; }
+        75% { opacity: 1; }
+        100% { transform: translateX(980px); opacity: 0; }
+      }
+      .pulse-safe {
+        animation: softPulse 2.8s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+      }
+      .pulse-alert {
+        animation: alertPulse 2.2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+      }
+      @keyframes softPulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.42; }
+      }
+      @keyframes alertPulse {
+        0%, 100% { opacity: 1; filter: drop-shadow(0 0 6px rgba(244, 63, 94, 0.45)); }
+        50% { opacity: 0.65; filter: drop-shadow(0 0 2px rgba(244, 63, 94, 0.15)); }
+      }
+      .wordmark-breath {
+        animation: titleBloom 6s ease-in-out infinite alternate;
+      }
+      @keyframes titleBloom {
+        0% { filter: drop-shadow(0 0 10px rgba(56, 189, 248, 0.14)); }
+        100% { filter: drop-shadow(0 0 24px rgba(34, 211, 238, 0.28)); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .rim-sheen, .glass-sweep, .pulse-safe, .pulse-alert, .wordmark-breath {
+          animation: none !important;
+          transform: none !important;
+          filter: none !important;
+        }
+      }
+    </style>
+  </defs>
+
+  <!-- Clipped stage -->
+  <g clip-path="url(#stageClip)">
+    <rect width="880" height="270" fill="url(#stageBg)"/>
+    <rect width="880" height="270" fill="url(#auroraWashTop)"/>
+    <rect width="880" height="270" fill="url(#auroraWashBottom)"/>
+
+    <!-- Subtle optical light sweep across background -->
+    <rect x="0" y="0" width="240" height="270" fill="url(#glassSweep)" class="glass-sweep"/>
+
+    <!-- Top specular rim gleam -->
+    <rect x="0" y="0" width="240" height="2" fill="url(#sheenGrad)" class="rim-sheen"/>
+  </g>
+
+  <!-- Outer hairline glass stroke -->
+  <rect x="0.75" y="0.75" width="878.5" height="268.5" rx="18" fill="none" stroke="url(#rimStroke)" stroke-width="1.2"/>
+
+  <!-- Left: Brand Identity Column -->
+  <g transform="translate(46, 40)">
+    <!-- Kicker pill -->
+    <g>
+      <rect x="0" y="0" width="278" height="24" rx="12" fill="#0F172A" fill-opacity="0.82" stroke="#38BDF8" stroke-opacity="0.24" stroke-width="1"/>
+      <circle cx="14" cy="12" r="3" fill="#34D399" class="pulse-safe"/>
+      <text x="25" y="15.5" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace" font-size="9.5" font-weight="600" fill="#94A3B8" letter-spacing="1.4">LINUX COMPROMISE ASSESSMENT</text>
+    </g>
+
+    <!-- App Icon + Display Wordmark -->
+    <g transform="translate(0, 44)">
+      <g filter="url(#bloomCyan)">
+        <rect width="60" height="60" rx="15" fill="#0B1326" stroke="#38BDF8" stroke-opacity="0.48" stroke-width="1.3"/>
+        <line x1="10" y1="0.8" x2="50" y2="0.8" stroke="#E0FEFF" stroke-opacity="0.45" stroke-width="1"/>
+        <path d="M 16 44 L 30 16 L 44 44" fill="none" stroke="url(#markStroke)" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <line x1="21.5" y1="44" x2="38.5" y2="44" stroke="#E0FEFF" stroke-width="2.6" stroke-linecap="round"/>
+      </g>
+
+      <g class="wordmark-breath">
+        <text x="78" y="47" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Segoe UI', sans-serif" font-size="50" font-weight="800" fill="url(#wordmarkRamp)" letter-spacing="6">AETHER</text>
+      </g>
+    </g>
+
+    <!-- Primary & secondary copy -->
+    <text x="2" y="136" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Segoe UI', sans-serif" font-size="16" font-weight="600" fill="#F8FAFC" letter-spacing="-0.1">
+      Read-only Linux threat hunting with zero forensic footprint.
+    </text>
+    <text x="2" y="159" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Segoe UI', sans-serif" font-size="13.5" font-weight="400" fill="#94A3B8">
+      Static ELF &amp; rootkit triage across processes, sockets, persistence, and kernel.
+    </text>
+
+    <!-- Quiet invariant bar -->
+    <g transform="translate(2, 184)" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace" font-size="10.5" font-weight="500">
+      <circle cx="5" cy="-3.5" r="2.5" fill="#34D399"/>
+      <text x="14" y="0" fill="#CBD5E1">Zero Execution</text>
+
+      <circle cx="144" cy="-3.5" r="2.5" fill="#38BDF8"/>
+      <text x="153" y="0" fill="#CBD5E1">O_NOATIME Read-Only</text>
+
+      <circle cx="312" cy="-3.5" r="2.5" fill="#22D3EE"/>
+      <text x="321" y="0" fill="#CBD5E1">Zero Telemetry</text>
+    </g>
+  </g>
+
+  <!-- Right: Apple Precision Instrument Card -->
+  <g transform="translate(570, 36)" filter="url(#cardElevation)">
+    <rect width="266" height="198" rx="14" fill="url(#cardGlass)" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1"/>
+    <!-- Card top specular highlight -->
+    <line x1="16" y1="0.8" x2="250" y2="0.8" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1"/>
+
+    <!-- Card header -->
+    <text x="16" y="23" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#7888A3" letter-spacing="1.4">FLIGHT DECK</text>
+    <circle cx="204" cy="19.5" r="3" fill="#34D399" class="pulse-safe"/>
+    <text x="213" y="23" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="9" font-weight="700" fill="#6EE7B7" letter-spacing="0.8">READY</text>
+    <line x1="0" y1="34" x2="266" y2="34" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Row 1: Process -->
+    <g transform="translate(14, 46)">
+      <circle cx="5" cy="9" r="3" fill="#34D399"/>
+      <text x="17" y="13" font-family="-apple-system, 'SF Pro Text', 'Inter', sans-serif" font-size="12" font-weight="500" fill="#E2E8F0">Process Hunter</text>
+      <rect x="184" y="0" width="54" height="18" rx="5" fill="#064E3B" fill-opacity="0.72" stroke="#34D399" stroke-opacity="0.35" stroke-width="0.8"/>
+      <text x="197" y="12.5" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="9" font-weight="700" fill="#6EE7B7">SAFE</text>
+    </g>
+
+    <!-- Row 2: Kernel DKOM -->
+    <g transform="translate(14, 74)">
+      <circle cx="5" cy="9" r="3" fill="#34D399"/>
+      <text x="17" y="13" font-family="-apple-system, 'SF Pro Text', 'Inter', sans-serif" font-size="12" font-weight="500" fill="#E2E8F0">Kernel kallsyms</text>
+      <rect x="184" y="0" width="54" height="18" rx="5" fill="#064E3B" fill-opacity="0.72" stroke="#34D399" stroke-opacity="0.35" stroke-width="0.8"/>
+      <text x="197" y="12.5" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="9" font-weight="700" fill="#6EE7B7">SAFE</text>
+    </g>
+
+    <!-- Row 3: Network Map -->
+    <g transform="translate(14, 102)">
+      <circle cx="5" cy="9" r="3" fill="#38BDF8"/>
+      <text x="17" y="13" font-family="-apple-system, 'SF Pro Text', 'Inter', sans-serif" font-size="12" font-weight="500" fill="#E2E8F0">Network Inodes</text>
+      <rect x="184" y="0" width="54" height="18" rx="5" fill="#0C4A6E" fill-opacity="0.72" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="0.8"/>
+      <text x="191" y="12.5" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="9" font-weight="700" fill="#7DD3FC">NTC 35</text>
+    </g>
+
+    <!-- Row 4: Persistence (Active Signal Glow) -->
+    <g transform="translate(14, 130)">
+      <circle cx="5" cy="9" r="3" fill="#F43F5E" class="pulse-alert"/>
+      <text x="17" y="13" font-family="-apple-system, 'SF Pro Text', 'Inter', sans-serif" font-size="12" font-weight="600" fill="#F8FAFC">Persistence</text>
+      <rect x="184" y="0" width="54" height="18" rx="5" fill="#7F1D1D" fill-opacity="0.82" stroke="#F43F5E" stroke-opacity="0.55" stroke-width="0.8"/>
+      <text x="191" y="12.5" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="9" font-weight="700" fill="#FDA4AF">ALR 95</text>
+    </g>
+
+    <!-- Verdict footer -->
+    <line x1="0" y1="162" x2="266" y2="162" stroke="#1E293B" stroke-width="1"/>
+    <rect x="14" y="172" width="2.5" height="14" rx="1.25" fill="#F43F5E"/>
+    <text x="24" y="183" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="9" font-weight="600" fill="#7888A3" letter-spacing="0.8">VERDICT</text>
+    <text x="86" y="183" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#FDA4AF" letter-spacing="0.4">ATTENTION · 1 ALERT</text>
+  </g>
+</svg>

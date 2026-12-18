@@ -1,0 +1,32 @@
+name: Request Tool Access / Demo
+description: Request evaluation access or a private demo build of Aether from the author.
+title: "[Access Request] "
+labels: ["access-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Aether's source code is maintained privately. Submit this short form to request an evaluation binary or private repository access.
+  - type: input
+    id: org
+    attributes:
+      label: Name / Team or Organization
+      placeholder: e.g., Jane Doe — Security Operations
+    validations:
+      required: true
+  - type: textarea
+    id: use_case
+    attributes:
+      label: Intended Use Case & Environment
+      description: Briefly describe what Linux environments or incident-response workflows you plan to evaluate Aether against.
+      placeholder: e.g., Cold-mount forensic triage on Debian/Ubuntu servers...
+    validations:
+      required: true
+  - type: input
+    id: contact
+    attributes:
+      label: Where should I follow up?
+      description: Your GitHub handle is automatically visible; optionally share a LinkedIn profile or work contact.
+      placeholder: "@yourhandle or LinkedIn URL"
+    validations:
+      required: false

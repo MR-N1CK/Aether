@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="114" viewBox="0 0 880 114" role="img" aria-label="Aether Key Architecture Specifications">
+  <defs>
+    <linearGradient id="glassCard" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#10182B"/>
+      <stop offset="100%" stop-color="#080D1A"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="numCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="numMint" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="numIce" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <style>
+      .dot-breath {
+        animation: breath 3s ease-in-out infinite;
+      }
+      @keyframes breath {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.4; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .dot-breath { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <!-- Card 1: Codebase & Binary -->
+  <g transform="translate(0, 2)">
+    <rect width="208" height="110" rx="14" fill="url(#glassCard)" stroke="url(#borderGrad)" stroke-width="1"/>
+    <line x1="16" y1="0.8" x2="192" y2="0.8" stroke="#E0FEFF" stroke-opacity="0.22" stroke-width="1"/>
+    <circle cx="18" cy="22" r="3" fill="#38BDF8" class="dot-breath"/>
+    <text x="27" y="25.5" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="9.5" font-weight="600" fill="#7888A3" letter-spacing="1.2">PURE GO 1.26</text>
+    <text x="16" y="62" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', sans-serif" font-size="25" font-weight="800" fill="url(#numCyan)" letter-spacing="-0.4">75.5k LOC</text>
+    <text x="16" y="88" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="11.5" fill="#94A3B8">30 Go packages · ~10 MB static</text>
+  </g>
+
+  <!-- Card 2: Forensic Guarantee -->
+  <g transform="translate(224, 2)">
+    <rect width="208" height="110" rx="14" fill="url(#glassCard)" stroke="url(#borderGrad)" stroke-width="1"/>
+    <line x1="16" y1="0.8" x2="192" y2="0.8" stroke="#E0FEFF" stroke-opacity="0.22" stroke-width="1"/>
+    <circle cx="18" cy="22" r="3" fill="#34D399" class="dot-breath"/>
+    <text x="27" y="25.5" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="9.5" font-weight="600" fill="#7888A3" letter-spacing="1.2">FORENSIC INVARIANT</text>
+    <text x="16" y="62" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', sans-serif" font-size="25" font-weight="800" fill="url(#numMint)" letter-spacing="-0.4">Zero Exec</text>
+    <text x="16" y="88" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="11.5" fill="#94A3B8">O_NOATIME + O_NOFOLLOW opens</text>
+  </g>
+
+  <!-- Card 3: Package Grounding -->
+  <g transform="translate(448, 2)">
+    <rect width="208" height="110" rx="14" fill="url(#glassCard)" stroke="url(#borderGrad)" stroke-width="1"/>
+    <line x1="16" y1="0.8" x2="192" y2="0.8" stroke="#E0FEFF" stroke-opacity="0.22" stroke-width="1"/>
+    <circle cx="18" cy="22" r="3" fill="#22D3EE" class="dot-breath"/>
+    <text x="27" y="25.5" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="9.5" font-weight="600" fill="#7888A3" letter-spacing="1.2">PKG GROUNDING</text>
+    <text x="16" y="62" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', sans-serif" font-size="25" font-weight="800" fill="url(#numIce)" letter-spacing="-0.4">4 Distros</text>
+    <text x="16" y="88" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="11.5" fill="#94A3B8">dpkg · apk · pacman · rpm</text>
+  </g>
+
+  <!-- Card 4: Presentation & Engines -->
+  <g transform="translate(672, 2)">
+    <rect width="208" height="110" rx="14" fill="url(#glassCard)" stroke="url(#borderGrad)" stroke-width="1"/>
+    <line x1="16" y1="0.8" x2="192" y2="0.8" stroke="#E0FEFF" stroke-opacity="0.22" stroke-width="1"/>
+    <circle cx="18" cy="22" r="3" fill="#38BDF8" class="dot-breath"/>
+    <text x="27" y="25.5" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="9.5" font-weight="600" fill="#7888A3" letter-spacing="1.2">AURORA DECK 2.6</text>
+    <text x="16" y="62" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', sans-serif" font-size="25" font-weight="800" fill="url(#numCyan)" letter-spacing="-0.4">60 FPS HUD</text>
+    <text x="16" y="88" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="11.5" fill="#94A3B8">TUI · CSP HTML · SIEM NDJSON</text>
+  </g>
+</svg>

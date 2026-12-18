@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="Aether: Read-Only Linux Compromise Assessment &amp; Threat Hunter">
+  <defs>
+    <!-- Deep-void canvas -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="60%" stop-color="#09101E"/>
+      <stop offset="100%" stop-color="#0E192D"/>
+    </linearGradient>
+
+    <!-- Aurora washes -->
+    <radialGradient id="auroraTopRight" cx="82%" cy="12%" r="65%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.30"/>
+      <stop offset="55%" stop-color="#0E7490" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#050811" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="auroraBottomLeft" cx="16%" cy="88%" r="60%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18"/>
+      <stop offset="60%" stop-color="#0E7490" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#050811" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Aurora accent ramp -->
+    <linearGradient id="rampGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0E7490"/>
+      <stop offset="55%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#E0FEFF"/>
+    </linearGradient>
+
+    <!-- Logo + card border gradients -->
+    <linearGradient id="markGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#E0FEFF"/>
+    </linearGradient>
+    <linearGradient id="cardBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0E7490" stop-opacity="0.40"/>
+    </linearGradient>
+
+    <!-- Cyber grid -->
+    <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#38BDF8" stroke-width="0.75" stroke-opacity="0.06"/>
+    </pattern>
+
+    <filter id="glowEffect" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+    <filter id="markGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feDropShadow dx="0" dy="0" stdDeviation="7" flood-color="#22D3EE" flood-opacity="0.45"/>
+    </filter>
+
+    <!-- HUD corner bracket -->
+    <path id="bracket" d="M 0 16 L 0 0 L 16 0" fill="none" stroke="#22D3EE" stroke-width="2" stroke-opacity="0.6"/>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1280" height="640" fill="url(#bgGrad)"/>
+  <rect width="1280" height="640" fill="url(#auroraTopRight)"/>
+  <rect width="1280" height="640" fill="url(#auroraBottomLeft)"/>
+  <rect width="1280" height="640" fill="url(#gridPattern)"/>
+
+  <!-- Luminous top rail -->
+  <rect width="1280" height="3" fill="url(#rampGrad)"/>
+
+  <!-- HUD corner brackets -->
+  <use href="#bracket" x="28" y="28"/>
+  <use href="#bracket" x="1252" y="28" transform="scale(-1,1) translate(-2536,0)"/>
+  <use href="#bracket" x="28" y="612" transform="scale(1,-1) translate(0,-1252)"/>
+  <use href="#bracket" x="1252" y="612" transform="scale(-1,-1) translate(-2536,-1252)"/>
+
+  <!-- ===================== Right: Flight Deck cockpit card ===================== -->
+  <g transform="translate(700, 90)">
+    <!-- Ambient shadow + glass surface -->
+    <rect x="8" y="10" width="500" height="460" rx="20" fill="#02040A" opacity="0.8" filter="url(#glowEffect)"/>
+    <rect width="500" height="460" rx="20" fill="#0A1120" stroke="url(#cardBorder)" stroke-width="1.5"/>
+
+    <!-- Window header -->
+    <path d="M 0 20 A 20 20 0 0 1 20 0 H 480 A 20 20 0 0 1 500 20 V 48 H 0 Z" fill="#060B16" opacity="0.92"/>
+    <line x1="0" y1="48" x2="500" y2="48" stroke="#24334F" stroke-width="1"/>
+    <circle cx="28" cy="24" r="5.5" fill="#FF5F56"/>
+    <circle cx="48" cy="24" r="5.5" fill="#FFBD2E"/>
+    <circle cx="68" cy="24" r="5.5" fill="#27C93F"/>
+    <text x="100" y="29" fill="#94A3B8" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12" letter-spacing="1">AETHER FLIGHT DECK &#183; LIVE SCAN</text>
+    <rect x="422" y="12" width="62" height="22" rx="5" fill="#22D3EE" fill-opacity="0.12" stroke="#22D3EE" stroke-opacity="0.35"/>
+    <text x="434" y="27" fill="#22D3EE" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700">60 FPS</text>
+
+    <!-- Module telemetry rows -->
+    <g transform="translate(14, 68)">
+      <!-- Row 1: CLEAN -->
+      <g transform="translate(0, 0)">
+        <rect width="472" height="50" rx="9" fill="#101C33" stroke="#24334F" stroke-width="1"/>
+        <circle cx="24" cy="25" r="4" fill="#34D399"/>
+        <text x="40" y="30" fill="#F8FAFC" font-family="-apple-system, 'Segoe UI', 'Inter', sans-serif" font-weight="600" font-size="15">Process Hunter</text>
+        <rect x="384" y="14" width="74" height="22" rx="5" fill="#064E3B" stroke="#34D399" stroke-opacity="0.4"/>
+        <text x="398" y="29" fill="#6EE7B7" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700">SAFE</text>
+      </g>
+      <!-- Row 2: ALERT -->
+      <g transform="translate(0, 62)">
+        <rect width="472" height="50" rx="9" fill="#101C33" stroke="#F43F5E" stroke-width="1.2"/>
+        <circle cx="24" cy="25" r="4" fill="#F43F5E"/>
+        <text x="40" y="30" fill="#F8FAFC" font-family="-apple-system, 'Segoe UI', 'Inter', sans-serif" font-weight="600" font-size="15">Persistence Audit</text>
+        <rect x="372" y="14" width="86" height="22" rx="5" fill="#7F1D1D" stroke="#F43F5E" stroke-opacity="0.5"/>
+        <text x="382" y="29" fill="#FDA4AF" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700">ALERT 95</text>
+      </g>
+      <!-- Row 3: CLEAN -->
+      <g transform="translate(0, 124)">
+        <rect width="472" height="50" rx="9" fill="#101C33" stroke="#24334F" stroke-width="1"/>
+        <circle cx="24" cy="25" r="4" fill="#34D399"/>
+        <text x="40" y="30" fill="#F8FAFC" font-family="-apple-system, 'Segoe UI', 'Inter', sans-serif" font-weight="600" font-size="15">Privilege &amp; Accounts</text>
+        <rect x="384" y="14" width="74" height="22" rx="5" fill="#064E3B" stroke="#34D399" stroke-opacity="0.4"/>
+        <text x="398" y="29" fill="#6EE7B7" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700">SAFE</text>
+      </g>
+      <!-- Row 4: NOTICE -->
+      <g transform="translate(0, 186)">
+        <rect width="472" height="50" rx="9" fill="#101C33" stroke="#38BDF8" stroke-width="1"/>
+        <circle cx="24" cy="25" r="4" fill="#38BDF8"/>
+        <text x="40" y="30" fill="#F8FAFC" font-family="-apple-system, 'Segoe UI', 'Inter', sans-serif" font-weight="600" font-size="15">Network Inode Map</text>
+        <rect x="372" y="14" width="86" height="22" rx="5" fill="#0C4A6E" stroke="#38BDF8" stroke-opacity="0.45"/>
+        <text x="382" y="29" fill="#7DD3FC" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700">NTC 35</text>
+      </g>
+      <!-- Row 5: CLEAN -->
+      <g transform="translate(0, 248)">
+        <rect width="472" height="50" rx="9" fill="#101C33" stroke="#24334F" stroke-width="1"/>
+        <circle cx="24" cy="25" r="4" fill="#34D399"/>
+        <text x="40" y="30" fill="#F8FAFC" font-family="-apple-system, 'Segoe UI', 'Inter', sans-serif" font-weight="600" font-size="15">Kernel Module Integrity</text>
+        <rect x="384" y="14" width="74" height="22" rx="5" fill="#064E3B" stroke="#34D399" stroke-opacity="0.4"/>
+        <text x="398" y="29" fill="#6EE7B7" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700">SAFE</text>
+      </g>
+    </g>
+
+    <!-- Verdict banner -->
+    <g transform="translate(14, 396)">
+      <rect width="472" height="44" rx="9" fill="#060B16" stroke="#24334F" stroke-width="1"/>
+      <rect x="0" y="0" width="3" height="44" rx="1.5" fill="url(#rampGrad)"/>
+      <text x="18" y="28" fill="#94A3B8" font-family="'JetBrains Mono', monospace" font-size="11" letter-spacing="1">HOST VERDICT</text>
+      <text x="130" y="28" fill="#FB7185" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="700">ATTENTION &#183; 1 ALERT &#183; 1 NOTICE</text>
+    </g>
+  </g>
+
+  <!-- ===================== Left: brand column ===================== -->
+  <g transform="translate(80, 100)">
+    <!-- Kicker capsule -->
+    <rect width="286" height="32" rx="16" fill="#22D3EE" fill-opacity="0.08" stroke="#22D3EE" stroke-opacity="0.35"/>
+    <circle cx="16" cy="16" r="4" fill="#22D3EE"/>
+    <text x="28" y="21" fill="#22D3EE" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700" letter-spacing="2">LINUX THREAT HUNTING</text>
+
+    <!-- Logo + wordmark -->
+    <g transform="translate(0, 64)" filter="url(#markGlow)">
+      <rect width="72" height="72" rx="19" fill="#0A1120" stroke="#22D3EE" stroke-width="2"/>
+      <path d="M 18 54 L 36 18 L 54 54" fill="none" stroke="url(#markGrad)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <line x1="25" y1="54" x2="47" y2="54" stroke="#E0FEFF" stroke-width="3.5" stroke-linecap="round"/>
+    </g>
+    <text x="92" y="120" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', sans-serif" font-size="66" font-weight="800" letter-spacing="4">AETHER</text>
+    <line x1="0" y1="164" x2="560" y2="164" stroke="#1E293B" stroke-width="1.5"/>
+    <rect x="0" y="162.5" width="120" height="3" rx="1.5" fill="url(#rampGrad)"/>
+
+    <!-- Tagline -->
+    <text x="0" y="212" fill="#E0FEFF" font-family="-apple-system, 'Segoe UI', 'Inter', sans-serif" font-size="29" font-weight="700">Read-only Linux compromise assessment.</text>
+    <text x="0" y="248" fill="#94A3B8" font-family="-apple-system, 'Segoe UI', 'Inter', sans-serif" font-size="19">Know if the endpoint is clean &#8212; without mutating evidentiary state.</text>
+
+    <!-- Capability chips -->
+    <g transform="translate(0, 282)" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="600">
+      <rect width="132" height="32" rx="8" fill="#101C33" stroke="#24334F" stroke-width="1"/>
+      <text x="14" y="21" fill="#38BDF8">100% STATIC</text>
+      <rect x="146" width="136" height="32" rx="8" fill="#101C33" stroke="#24334F" stroke-width="1"/>
+      <text x="160" y="21" fill="#34D399">O_NOATIME</text>
+      <rect x="296" width="150" height="32" rx="8" fill="#101C33" stroke="#24334F" stroke-width="1"/>
+      <text x="310" y="21" fill="#22D3EE">DUAL YARA-X</text>
+      <rect x="460" width="132" height="32" rx="8" fill="#101C33" stroke="#24334F" stroke-width="1"/>
+      <text x="474" y="21" fill="#E0FEFF">4 DISTROS</text>
+    </g>
+
+    <!-- Invariants banner -->
+    <g transform="translate(0, 344)">
+      <rect width="592" height="44" rx="10" fill="#04070F" stroke="#22D3EE" stroke-width="1" stroke-opacity="0.3"/>
+      <rect x="0" y="0" width="3" height="44" rx="1.5" fill="url(#rampGrad)"/>
+      <text x="20" y="28" fill="#F0FDFF" font-family="-apple-system, 'Segoe UI', 'Inter', sans-serif" font-size="13.5" font-weight="600">
+        <tspan fill="#34D399">&#10003;</tspan> No sample execution &#160;&#160;&#8226;&#160;&#160; <tspan fill="#34D399">&#10003;</tspan> Zero outbound telemetry &#160;&#160;&#8226;&#160;&#160; <tspan fill="#34D399">&#10003;</tspan> MITRE ATT&amp;CK mapped
+      </text>
+    </g>
+
+    <!-- Triage scope -->
+    <text x="0" y="436" fill="#64748B" font-family="'JetBrains Mono', monospace" font-size="12" letter-spacing="1">TRIAGE SCOPE</text>
+    <text x="0" y="462" fill="#CBD5E1" font-family="'JetBrains Mono', monospace" font-size="14.5" font-weight="500">Processes &#183; Persistence &#183; Accounts &#183; Sockets &#183; Kernel &#183; Files</text>
+
+    <!-- Footer meta -->
+    <text x="0" y="520" fill="#475569" font-family="'JetBrains Mono', monospace" font-size="12" letter-spacing="0.8">github.com/MR-N1CK/aether &#160;&#183;&#160; APACHE-2.0 &#160;&#183;&#160; PURE GO &#183; ~11 MB STATIC BINARY</text>
+  </g>
+</svg>
